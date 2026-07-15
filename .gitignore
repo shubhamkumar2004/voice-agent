@@ -19,3 +19,5 @@ outputs/
 
 # Environment variables
 .env
+
+backend/reply.wav
